@@ -1,0 +1,13 @@
+school-api/
+│── node_modules/
+│── config/
+│   └── db.js
+│── routes/
+│   └── schoolRoutes.js
+│── controllers/
+│   └── schoolController.js
+│── utils/
+│   └── distance.js
+│── .env
+│── app.js
+│── package.json
